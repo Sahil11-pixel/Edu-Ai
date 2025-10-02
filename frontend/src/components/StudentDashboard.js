@@ -286,9 +286,9 @@ const StudentDashboard = ({ user, token, onLogout }) => {
                     <Lightbulb className="h-5 w-5 text-green-600" />
                     <h3 className="font-semibold text-gray-900">AI Assistant Answer</h3>
                   </div>
-                  <p className="text-gray-700 leading-relaxed whitespace-pre-wrap">
-                    {searchResult.api_answer}
-                  </p>
+                  <div className="text-gray-700 leading-relaxed whitespace-pre-wrap" data-testid="ai-answer-content">
+                    {searchResult.api_answer || 'No AI response available'}
+                  </div>
                 </div>
               </div>
             )}
