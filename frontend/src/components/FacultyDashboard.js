@@ -280,12 +280,21 @@ const FacultyDashboard = ({ user, token, onLogout }) => {
                     id="file-upload"
                     data-testid="file-upload-input"
                   />
-                  <label htmlFor="file-upload" className="cursor-pointer">
+                  <label htmlFor="file-upload" className="cursor-pointer block w-full">
                     <Upload className="mx-auto h-12 w-12 text-gray-400 mb-4" />
                     <p className="text-sm text-gray-600">
                       Click to select PDF file or drag and drop
                     </p>
                   </label>
+                  <Button
+                    type="button"
+                    variant="outline"
+                    onClick={() => document.getElementById('file-upload').click()}
+                    className="mt-4"
+                    data-testid="file-select-btn"
+                  >
+                    Select File
+                  </Button>
                 </div>
                 
                 {selectedFile && (
